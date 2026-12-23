@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voxel Drama Studio — Story-to-Code Deterministic 3D Video Generator</title>
+    <meta
+      name="description"
+      content="Turn any story into deterministic 3D voxel drama videos through code. Combines Story Suggestions, React Three Fiber, Sculta procedural rigs, Remotion compositions, Neural TTS, Faster-Whisper kinetic captions, and full automated rendering and publishing."
+    />
+    <meta property="og:title" content="Voxel Drama Studio — Story-to-Code Deterministic 3D Video Generator" />
+    <meta
+      property="og:description"
+      content="Generate deterministic 9:16 and 16:9 3D voxel drama videos from story prompts through code with Story Suggestions, full automated pipeline runs, Neural TTS, kinetic captions, and automated publishing."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        var extRe = /(?:chrome|moz|safari|safari-web|edge)-extension:\/\//i;
+        var mmRe = /failed to connect to metamask/i;
+        function isExt(val, filename) {
+          var msg = (val && val.message) || (typeof val === 'string' ? val : '');
+          var stack = (val && val.stack) || '';
+          return extRe.test(filename || '') || extRe.test(stack) || mmRe.test(msg);
+        }
+        window.addEventListener('error', function (e) {
+          if (isExt(e.error || e.message, e.filename)) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+          }
+        }, true);
+        window.addEventListener('unhandledrejection', function (e) {
+          if (isExt(e.reason)) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+          }
+        }, true);
+      })();
+    </script>
+  </head>
+  <body class="bg-[#0B0D12] text-[#F1F5F9] antialiased selection:bg-amber-500/30 selection:text-amber-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

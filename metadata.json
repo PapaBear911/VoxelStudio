@@ -1,0 +1,6 @@
+{
+  "name": "VoxelCast Studio",
+  "description": "Deterministic 3D video studio combining React Three Fiber, Sculta procedural rigs, Remotion compositions, Roblox and Minecraft rigs, weather systems, Chatterbox TTS, Faster-Whisper alignment, kinetic captions, and automated TikTok and YouTube Shorts publishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
